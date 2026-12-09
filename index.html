@@ -195,7 +195,7 @@
         <p class="sub" style="margin-top:10px">Ncamiso · 083 224 9675</p>
       </div>
       <div>
-        <a class="btn alt" id="waBtn" href="#">Buza ku-WhatsApp</a>
+        <a class="btn alt" id="waBtn" href="#">Buza kuWam</a>
         <p class="sub" style="margin-top:10px" id="waText"></p>
       </div>
     </div>
@@ -240,7 +240,7 @@ $("dMap").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIC
 $("dDress").textContent = CONFIG.dress;
 $("foot").textContent = "Enkosi · Siyanilindela";
 if (/^27\d{9}$/.test(CONFIG.whatsapp) && CONFIG.whatsapp !== "27000000000"){
-  $("waText").textContent = CONFIG.rsvpPhoneText;
+  $("waText").textContent = "Wam · " + CONFIG.rsvpPhoneText;
   const waMsg = "Molo! Ndinombuzo ngoMgidi ka-" + CONFIG.name + ".";
   $("waBtn").href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(waMsg);
   $("waBtn2").href = "https://wa.me/27832249675?text=" + encodeURIComponent(waMsg);
