@@ -182,9 +182,15 @@
     </form>
     <p class="status" id="status" aria-live="polite" hidden></p>
 
-    <div class="wa">
-      <a class="btn alt" id="waBtn" href="#">Buza ku-WhatsApp</a>
-      <p class="sub" style="margin-top:10px" id="waText"></p>
+    <div class="wa" style="display:flex;flex-wrap:wrap;justify-content:center;gap:24px">
+      <div>
+        <a class="btn alt" id="waBtn" href="#">Buza ku-WhatsApp</a>
+        <p class="sub" style="margin-top:10px" id="waText"></p>
+      </div>
+      <div>
+        <a class="btn alt" id="waBtn2" href="#">Buza kuNcamiso</a>
+        <p class="sub" style="margin-top:10px">Ncamiso · 083 224 9675</p>
+      </div>
     </div>
   </section>
 </main>
@@ -230,6 +236,7 @@ if (/^27\d{9}$/.test(CONFIG.whatsapp) && CONFIG.whatsapp !== "27000000000"){
   $("waText").textContent = CONFIG.rsvpPhoneText;
   const waMsg = "Molo! Ndinombuzo ngoMgidi ka-" + CONFIG.name + ".";
   $("waBtn").href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(waMsg);
+  $("waBtn2").href = "https://wa.me/27832249675?text=" + encodeURIComponent(waMsg);
 } else {
   document.querySelector(".wa").style.display = "none";
 }
